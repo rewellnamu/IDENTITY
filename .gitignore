@@ -1,0 +1,26 @@
+# Ignore logs and exported logs
+logs/
+*.log
+
+# Ignore known faces directory (contains user images)
+known_faces/
+
+# Ignore Python cache and environment files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.venv
+env/
+venv/
+
+# Ignore Gradio session files
+gradio_cached_examples/
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
+
+# Ignore exported log files
+recognition_log_*.json
